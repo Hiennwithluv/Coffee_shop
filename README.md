@@ -107,9 +107,9 @@ Chạy ứng dụng:
 
 Truy cập trình duyệt theo đường dẫn:
 
-http://localhost/coffee_shop/ (với XAMPP)
+http://localhost/coffee_shop/ (với Laragon)
 
-hoặc http://coffee_shop.test/ (với Laragon).
+hoặc http://coffee_shop.test/ (với XAMPP).
 
 🔑 Tài khoản đăng nhập mẫu
 
